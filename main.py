@@ -121,34 +121,42 @@ def solve(data: bytes) -> str:
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 = 1; nc = v
+                                n1 = 1
+                                nc = v
                         elif dv < 0:
                             cand = du - dv - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u + W
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv < 0:
                             cand = du - dv - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u - 1
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv < 0:
                             cand = du - dv - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u + 1
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv < 0:
                             cand = du - dv - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         if best and du - 1 + db >= best:
                             ff = [u]
                             break
@@ -219,34 +227,42 @@ def solve(data: bytes) -> str:
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 = 1; nc = v
+                                n1 = 1
+                                nc = v
                         elif dv > 0:
                             cand = dv - du - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u + W
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv > 0:
                             cand = dv - du - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u - 1
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv > 0:
                             cand = dv - du - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         v = u + 1
                         dv = dist[v]
                         if dv == 0:
                             if grid[v] != 35:
-                                n1 += 1; nc = v
+                                n1 += 1
+                                nc = v
                         elif dv > 0:
                             cand = dv - du - 1
-                            if best == 0 or cand < best: best = cand
+                            if best == 0 or cand < best:
+                                best = cand
                         if best and df + (-du - 1) >= best:
                             bf = [u]
                             break
